@@ -127,7 +127,7 @@ Contribuyo a **[Practice Software Testing (Toolshop)](https://github.com/testsmi
       <img src="https://streak-stats.demolab.com/?user=Dyplox&theme=transparent&hide_border=true" alt="Racha de contribuciones de Dyplox" width="100%">
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dyplox&layout=compact&theme=transparent&hide_border=true&cache_seconds=86400" alt="Lenguajes más usados por Dyplox" width="100%">
+      <img src="./profile/top-langs.svg" alt="Lenguajes más usados por Dyplox" width="100%">
     </td>
   </tr>
 </table>
